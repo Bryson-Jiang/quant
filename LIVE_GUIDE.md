@@ -45,6 +45,11 @@ cd C:\path\to\Quant
 | `analyze_pool_correlations.py` | 离线画候选对现有18只的相关性热图，比较长期、最近一年和下跌期 | `output/pool_correlations_20261109/`相关性/样本数/稳定性/排序；报告`docs/pool_correlations_20261109.md`与两张热图，需已有上一行的缓存及结果，不改默认 |
 | `research_ivol_impact.py` | 离线统计IVOL改变选仓的频率、代表案例和18只ETF持仓时间 | `output/ivol_impact_20261110/`全部周事件、条件回放、逐日权重与检查；报告`docs/ivol_impact_20261110.md`及4张图，需已有因子研究的18只行情缓存；`--report-only`只重画已有结果，不改默认 |
 | `research_rsi.py` | 测试两种RSI、不同窗口和评分方式；先直接运行，再用`--download-latest`追加观察 | `output/rsi_20261120/`84组评分结果、IC/预测R²、年度选参与稳健性检查；报告`docs/rsi_research_20261120.md`及3张图，主比较读取冻结行情，新增数据用独立缓存，不改实盘 |
+| `research_joint_cl120.py` | 复现CL120条件扩池、量价、份额、净值和利率研究，首次先加`--download` | `output/joint_cl120_20261122/`96组回测、分段、预测检验和压力测试。运行`plot_cl120_joint.py`生成报告配图，报告在`docs/cl120_joint_research_20261122.md` |
+| `research_cl120_oct_nov.py` | 按策略启用顺序回放 2026 年 10 月至 11 月，首次加 `--download` | `output/oct_nov_20261127/`区间表现、基准、逐日收益归因及图表 |
+| `research_volume_cl120.py` 与 `research_upside_volume.py` | 回测量能、量价及放量上涨持续性，先用前者的 `--download` 准备行情 | `output/volume_cl120_20261127/` 与 `output/upside_volume_20261127/` |
+| `research_risk_overlay.py` | 复现时序退出和股、商、债风险预算，读取 11 月 27 日的量价研究行情 | `output/risk_overlay_20261129/`触发事件、风险归因及压力测试 |
+| `research_dec14_review.py` 与 `research_cl120_diversification.py` | 回放银行与消费、止盈及行业分散度。先运行 `research_cl120_diversification.py --download` 准备行情 | `output/dec14_review_20261214/` 与 `output/cl120_diversification_20261214/` |
 | `analyze_performance.py` | 离线计算默认策略七项指标，核对ETF完整回合及账户周期 | `output/performance_metrics_current/`指标JSON、闭合/开放回合、账户周期和年度汇总；报告`docs/performance_metrics_current.md`；需匹配截止日的Backtrader订单 |
 
 `research_reversal.py`、`research_vol8.py`、`research_dividend_reversion.py`、`research_strategy_optimization.py` 等是历史研究复现入口，有各自冻结的基线；平时不用逐个运行，也不会自动切换实盘默认。查看某入口支持的参数可在命令末尾加 `--help`。
