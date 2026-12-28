@@ -1,0 +1,63 @@
+{
+  "end": "2026-12-25",
+  "start": "2018-01-01",
+  "symbol": "510300",
+  "risk_config": {
+    "max_risky_positions": 3,
+    "target_vol": 0.08,
+    "max_risky_weight": 0.7,
+    "bear_scale": 0.5,
+    "short_momentum_days": 20,
+    "long_momentum_days": 40,
+    "momentum_skip_days": 0,
+    "trend_days": 40,
+    "max_single_risky_weight": 0.3,
+    "inverse_vol_exponent": 1.0,
+    "rank_buffer_size": 4,
+    "mandatory_top_rank": 1,
+    "ma_reversion_days": 20,
+    "ma_reversion_strength": 0.5
+  },
+  "cases_before_matches": 220,
+  "unique_weight_paths": 220,
+  "periods": {
+    "2018+": [
+      "2018",
+      "2026"
+    ],
+    "2022+": [
+      "2022",
+      "2026"
+    ],
+    "2018–21": [
+      "2018",
+      "2021"
+    ],
+    "2022–24": [
+      "2022",
+      "2024"
+    ],
+    "2025+": [
+      "2025",
+      "2026"
+    ],
+    "2026": [
+      "2026",
+      "2026"
+    ]
+  },
+  "time_screen_cost_bps": 10,
+  "unchanged_gate": "positive_40d_momentum",
+  "rebound": {
+    "prior_drawdown_high_days": 40,
+    "confirmation_ma": 10
+  },
+  "accel": {
+    "prior_annualization_not_used": true,
+    "momentum": 20,
+    "trend": 40,
+    "prior_volatility_window": 60,
+    "normalize_by_prior_daily_volatility": true
+  },
+  "validation": "production targets and daily proceeds, cutoff replay, future shocks and common starting positions"
+}

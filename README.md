@@ -50,6 +50,10 @@ IVOL的[持仓影响报告](docs/ivol_impact_20261110.md)统计直接过滤与�
 
 新增[RSI评分研究](docs/rsi_research_20261120.md)：84个固定方案比较SMA/Wilder、7/14/28日窗口及四种评分方向，包含费用、IC/预测R²、年度选参、参数邻域及新增10日观察。28日过热扣分仅小幅改善历史指标，收益集中在2024年两次直接改变，继续观察、未接入CL120实盘。入口`python research_rsi.py`；因子用`FactorSpec("rsi", N)`或`FactorSpec("rsi_wilder", N)`调用。
 
+[CL120扩池与多因子研究](docs/cl120_joint_research_20261122.md)在7只新增权益ETF、2只防守ETF及原池上比较96种方案。`etf_rotation/etf_factors.py`保存趋势连续性、量能确认、滞后份额变化、已公告溢价和Shibor变化。研究入口为`python research_joint_cl120.py`。直接扩池和组合叠加未形成稳定增益，趋势连续性及溢价扣分保留为研究观察。
+
+[最新研究记录](RESEARCH.md)汇总量价因子、10 至 11 月下行窗口、时序退出、股债商品风控，以及以独立暴露和持仓集中度为目标的扩池复核。
+
 默认策略的年化、夏普、卡玛、回撤、完整ETF回合胜率/盈亏比及换手见[七项指标报告](docs/performance_metrics_current.md)，入口`python analyze_performance.py`。该入口离线统计，不切换策略；将账户周期与ETF持仓回合、双边换手与单边等效、金额盈亏比与收益率盈亏比分开，闭合和开放回合均核对终值。
 
 ## 规则
