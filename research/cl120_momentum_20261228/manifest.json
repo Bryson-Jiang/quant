@@ -1,0 +1,108 @@
+{
+  "start": "2018-01-01",
+  "cutoff": "2026-12-25",
+  "cases": 418,
+  "core_parameters": {
+    "max_risky_positions": 3,
+    "target_vol": 0.08,
+    "max_risky_weight": 0.7,
+    "bear_scale": 0.5,
+    "short_momentum_days": 20,
+    "long_momentum_days": 40,
+    "momentum_skip_days": 0,
+    "trend_days": 40,
+    "max_single_risky_weight": 0.3,
+    "inverse_vol_exponent": 1.0,
+    "rank_buffer_size": 4,
+    "mandatory_top_rank": 1,
+    "ma_reversion_days": 20,
+    "ma_reversion_strength": 0.5
+  },
+  "ivol": {
+    "benchmark": "510300",
+    "window": 120,
+    "min_assets": 3,
+    "max_normalized_rank": 0.75,
+    "comparison_symbols": [
+      "510300",
+      "159915",
+      "159995",
+      "159875",
+      "159928",
+      "512660",
+      "515070",
+      "512880",
+      "512800",
+      "561360"
+    ],
+    "adopted_on": "2026-11-09",
+    "effective_signal_date": "2026-11-06",
+    "first_execution_date": "2026-11-09",
+    "previous_strategy": "weekly_core17_vol8_ma20a05_div512890_ma200_in0_out4_defense30",
+    "previous_core_strategy": "weekly_17_etf_fast_40_20_vol8_ma20a05_buffer4_top1_single30"
+  },
+  "satellite": {
+    "symbol": "512890",
+    "ma_days": 200,
+    "entry_deviation": 0.0,
+    "exit_deviation": 0.04,
+    "max_holding_days": null,
+    "max_weight": 0.3,
+    "funding": "cash_then_bond",
+    "adopted_on": "2026-10-21",
+    "effective_signal_date": "2026-10-23",
+    "first_execution_date": "2026-10-26",
+    "initially_active": false
+  },
+  "live_anchors_used": false,
+  "cost_bps": [
+    5,
+    10,
+    20
+  ],
+  "rank_reference": [
+    "510300",
+    "159915",
+    "159941",
+    "518880",
+    "511260",
+    "159995",
+    "159875",
+    "159928",
+    "512660",
+    "515070",
+    "512880",
+    "512800",
+    "513520",
+    "561360",
+    "159985",
+    "159980",
+    "513180"
+  ],
+  "periods": {
+    "2018+": [
+      "2018",
+      "2026"
+    ],
+    "2022+": [
+      "2022",
+      "2026"
+    ],
+    "2018–21": [
+      "2018",
+      "2021"
+    ],
+    "2022–24": [
+      "2022",
+      "2024"
+    ],
+    "2025+": [
+      "2025",
+      "2026"
+    ],
+    "2026": [
+      "2026",
+      "2026"
+    ]
+  }
+}
